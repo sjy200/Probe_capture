@@ -1,0 +1,4 @@
+# Python 3 dependencies for the retained Python analysis scripts.
+# Versions should be pinned after the original runtime is identified.
+scipy
+ete3

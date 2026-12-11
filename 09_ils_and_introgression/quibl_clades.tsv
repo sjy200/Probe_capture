@@ -1,0 +1,7 @@
+clade	ingroup_taxa
+Clade1	Discoplax-hirtipes,Plagusia-squamosa,Metopograpsus-frontalis
+Clade2	Discoplax-hirtipes,Metopograpsus-frontalis,SBRA19
+Clade3	Discoplax-hirtipes,SBRA19,Chasmagnathus-convexus
+Clade4	SBRA19,Chasmagnathus-convexus,Xenograpsus-testudinatus
+Clade5	SBRA19,Chasmagnathus-convexus,Ilyoplax-formosensis
+Clade6	Chasmagnathus-convexus,Xenograpsus-testudinatus,Ilyoplax-formosensis

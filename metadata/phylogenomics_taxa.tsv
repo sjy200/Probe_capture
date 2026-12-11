@@ -1,0 +1,33 @@
+superfamily	family	species	study_label	data_source	role	accession	accession_type	sample_id
+Grapsoidea	Gecarcinidae	Discoplax hirtipes		RNA-seq	Ingroup	SAMC8571504	BioSample	Di_hir_RNA
+Grapsoidea	Grapsidae	Grapsus albolineatus		Probe_capture	Ingroup	SAMC8571491	BioSample	Gr_alb_cap
+Grapsoidea	Grapsidae	Metopograpsus frontalis		RNA-seq	Ingroup	SAMC8571508	BioSample	Me_fro_RNA
+Grapsoidea	Plagusiidae	Plagusia squamosa		RNA-seq	Ingroup	SRR8668056	SRA_run	
+Grapsoidea	Sesarmidae	Chiromantes haematocheir	SBRA19	RNA-seq	Reference	SAMC8571512	BioSample	Ch_hae_ref_RNA
+Grapsoidea	Sesarmidae	Clistocoeloma sinense		Probe_capture	Ingroup	SAMC8571488	BioSample	Cl_sin_cap
+Grapsoidea	Sesarmidae	Episesarma versicolor		Probe_capture	Ingroup	SAMC8571490	BioSample	Ep_ver_cap
+Grapsoidea	Sesarmidae	Parasesarma exquisitum		Probe_capture	Ingroup	SAMC8571497	BioSample	Pa_exq_cap
+Grapsoidea	Sesarmidae	Parasesarma maipoense		Probe_capture	Ingroup	SAMC8571498	BioSample	Pa_mai_cap
+Grapsoidea	Sesarmidae	Parasesarma pictum		Probe_capture	Ingroup	SAMC8571499	BioSample	Pa_pic_cap
+Grapsoidea	Sesarmidae	Parasesarma ungulatum		Probe_capture	Ingroup	SAMC8571500	BioSample	Pa_ung_cap
+Grapsoidea	Varunidae	Chasmagnathus convexus		RNA-seq	Ingroup	SAMC8571503	BioSample	Ch_con_RNA
+Grapsoidea	Varunidae	Helicana doerjesi		Probe_capture	Ingroup	SAMC8571492	BioSample	He_doe_cap
+Grapsoidea	Varunidae	Helice latimera		Probe_capture	Ingroup	SAMC8571493	BioSample	He_lat_cap
+Grapsoidea	Varunidae	Hemigrapsus sanguineus		Probe_capture	Ingroup	SAMC8571494	BioSample	He_san_cap
+Grapsoidea	Xenograpsidae	Xenograpsus testudinatus		RNA-seq	Ingroup	SRR8668063	SRA_run	
+Ocypodoidea	Camptandriidae	Paracleistostoma depressum		Probe_capture	Ingroup	SAMC8571496	BioSample	Pa_dep_cap
+Ocypodoidea	Dotillidae	Dotilla wichmanni		Probe_capture	Ingroup	SAMC8571489	BioSample	Do_wic_cap
+Ocypodoidea	Dotillidae	Ilyoplax formosensis		RNA-seq	Ingroup	SAMC8571505	BioSample	Il_for_RNA
+Ocypodoidea	Dotillidae	Scopimera bitympana		RNA-seq	Ingroup	SAMC8571511	BioSample	Sc_bit_RNA
+Ocypodoidea	Dotillidae	Scopimera intermedia		Probe_capture	Ingroup	SAMC8571501	BioSample	Sc_int_cap
+Ocypodoidea	Macrophthalmidae	Chaenostoma orientale		Probe_capture	Ingroup	SAMC8571487	BioSample	Ch_ori_cap
+Ocypodoidea	Macrophthalmidae	Macrophthalmus abbreviatus		RNA-seq	Ingroup	SAMC8571507	BioSample	Ma_abb_RNA
+Ocypodoidea	Mictyridae	Mictyris brevidactylus		Probe_capture	Ingroup	SAMC8571495	BioSample	Mi_bre_cap
+Ocypodoidea	Ocypodidae	Ocypode ceratophthalmus		RNA-seq	Ingroup	SRR8668061	SRA_run	
+Ocypodoidea	Ocypodidae	Tubuca acuta		Probe_capture	Ingroup	SAMC8571502	BioSample	Tu_acu_cap
+Ocypodoidea	Xenophthalmidae	Anomalifrons lightana		Probe_capture	Ingroup	SAMC8571485	BioSample	An_lig_cap
+Pinnotheroidea	Pinnotheridae	Arcotheres boninensis		Probe_capture	Ingroup	SAMC8571486	BioSample	Ar_bon_cap
+Pinnotheroidea	Pinnotheridae	Pinnotheridae sp.		RNA-seq	Ingroup	SAMC8571510	BioSample	Pi_sp_RNA
+Outgroup	Outgroup	Liagore rubromaculata		RNA-seq	Outgroup	SAMC8571506	BioSample	Li_rub_RNA
+Outgroup	Outgroup	Ovalipes punctatus		RNA-seq	Outgroup	SRR8668047	SRA_run	
+Outgroup	Outgroup	Pilumnus cursor		RNA-seq	Outgroup	SAMC8571509	BioSample	Pi_cur_RNA

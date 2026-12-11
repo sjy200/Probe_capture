@@ -1,0 +1,17 @@
+#NEXUS
+
+begin params; 
+
+  brlens = (0-544) 
+
+end;  
+
+begin run; 
+ numruns 4 
+ numCoupledChains 4 
+ numgen 1000000 
+ samplingFreq 1000
+ numswapspergen 4 
+ parsimonyStart  true
+end; 
+
