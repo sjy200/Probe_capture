@@ -10,7 +10,7 @@ to the environment used for the population-genetics jobs.
 | Stage | Software and packages |
 | --- | --- |
 | Sampling map | R, tidyverse, sf, ggspatial, geodata and patchwork. The spatial stack may require GDAL, GEOS and PROJ. |
-| Read QC and transcriptomes | SRA Toolkit through parallel-fastq-dump, FastQC, Java, Trimmomatic 0.39 as indicated by the original path, Kraken2, pairfq, MultiQC, Rscript, GNU awk and grep, bc and the Perl-compatible `rename` command. ORP uses Apptainer and the original `ORP.sif` environment. ORF extraction uses TransDecoder and CD-HIT. |
+| Read QC and transcriptomes | SRA Toolkit through parallel-fastq-dump, FastQC, Java, Trimmomatic 0.39 as indicated by the original path, Kraken2, pairfq, MultiQC, GNU awk and grep, bc and the Perl-compatible `rename` command. ORP uses Apptainer and the original `ORP.sif` environment. ORF extraction uses TransDecoder and CD-HIT. |
 | Orthology | BLAST+ `makeblastdb`, `blastn`, `tblastx` and AliBaSeq in Python 2. |
 | Capture efficiency | seqtk, Trinity, kallisto, Salmon, GNU grep, bc and `column`. R packages include ggplot2, dplyr, tidyr, stringr, readr, scales, ggpubr, patchwork, ape and ragg. The paired plot expects a Cairo-capable R graphics setup and uses Arial in its theme. |
 | Phylogenetic trees | MAFFT, trimAl, IQ-TREE 3, ASTRAL-Pro3, Java and MACSE v2.07. The original Slurm script names the `seqkit` Conda environment. The disabled historical commands reference SeqKit, Perl and FASconCAT-G v1.06.1. phylter analysis uses phylter, ape, treeio, seqinr and phangorn. ExaBayes uses MPI through MPICH. Figure 6 uses interactive R with ggtree, treeio, ape, stringr, phytools, ggplot2, dplyr and readxl. |

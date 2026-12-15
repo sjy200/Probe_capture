@@ -368,16 +368,9 @@ cut -f 1 $2 | while read i; do
 	echo -e $i"\t"$INPUT"\t"$OUTPUT"\t"$SURVIVING"%" >> Kraken_results;
 done
 
-# Draw a histogram for the results of Kraken
-echo "ID	Input	Output	Surviving" > bar_graph_input
-grep -E '^[A-Z][A-Z][A-Z][0-9]*' Kraken_results | sed 's/ //' >> bar_graph_input
-LINE=$( grep -E '^[A-Z][A-Z][A-Z][0-9]*' Kraken_results | wc -l )
-Rscript "${QC_BAR_GRAPH_R:-$(dirname "$(readlink -f "$0")")/bar_graph.R}" bar_graph_input $LINE Kraken_results.svg
-rm bar_graph_input
-
 # Report folder
 mkdir -p Report_preprocessing
-mv Kraken_results Kraken_results.svg multiqc_report.html multiqc_data Report_preprocessing/
+mv Kraken_results multiqc_report.html multiqc_data Report_preprocessing/
 echo; echo "Done, the Aggregated data is in 'Report_preprocessing' folder."; echo
 
 

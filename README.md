@@ -93,9 +93,8 @@ bash "$REPO/03_exome_reference/extract_and_deduplicate_orfs.sh"
 
 Run preprocessing on staged copies. It appends local sample IDs to the
 lists and moves FASTQs into sample directories. Set `TRIMMOMATIC_DIR`,
-`TRIMMOMATIC_ADAPTER`, `KRAKEN2_DB` and `QC_BAR_GRAPH_R` for the
-original program directory, adapter FASTA, contamination database and
-report helper. ORP uses `ORP_IMAGE` (default `ORP.sif`) and
+`TRIMMOMATIC_ADAPTER`, and `KRAKEN2_DB` for the original program directory,
+adapter FASTA, and contamination database. ORP uses `ORP_IMAGE` (default `ORP.sif`) and
 `ORP_DATA_DIR` (default `assembly/`) and expects processed reads
 under each sample ID. Stage the ORP transcriptome FASTAs together
 before ORF extraction.
@@ -345,9 +344,3 @@ script is unavailable.
 ## Release information
 
 Obtain third-party tools such as STRUCTURE and QuIBL under their own terms.
-
-For manuscript review, provide access to the analysis code, data and metadata.
-Archive a fixed version of the code and documentation in Zenodo, Dryad or a
-similar preservation repository and cite its permanent record in the manuscript's
-data accessibility statement. Include the permanent links to supporting datasets
-in the statement when the manuscript is accepted. [Molecular Ecology Resources author guidelines](https://onlinelibrary.wiley.com/page/journal/17550998/homepage/forauthors.html)
